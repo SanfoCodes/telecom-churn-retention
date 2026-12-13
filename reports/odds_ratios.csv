@@ -1,0 +1,24 @@
+feature,odds_ratio
+Internet: Fiber optic,2.529
+Paperless billing,1.463
+Pays by: Electronic check,1.44
+Multiple phone lines,1.416
+Streaming movies,1.347
+Streaming TV,1.331
+Senior citizen,1.162
+Pays by: Mailed check,1.053
+Has a partner,1.025
+Device protection add-on,1.0
+Pays by: Credit card,0.973
+Online backup add-on,0.828
+Has dependents,0.82
+Tech support add-on,0.726
+Online security add-on,0.681
+Has phone service,0.612
+Contract: One year,0.46
+Tenure: 7-12 months,0.456
+Internet: No internet,0.428
+Tenure: 13-24 months,0.315
+Tenure: 25-48 months,0.207
+Contract: Two year,0.175
+Tenure: Over 48 months,0.153

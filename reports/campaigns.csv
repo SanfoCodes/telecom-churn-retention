@@ -1,0 +1,5 @@
+,customers_targeted,share_targeted,churners_targeted,share_of_churners_reached,expected_customers_saved,revenue_saved,offer_cost,profit
+offer_to_everyone,1409.0,1.0,374.0,1.0,112.2,97974.0,70450.0,27524.0
+offer_to_all_month_to_month,773.0,0.5486,329.0,0.8797,98.7,83946.0,38650.0,45296.0
+top_20pct_by_risk,282.0,0.2001,187.0,0.5,56.1,52317.0,14100.0,38217.0
+model_expected_value_rule,627.0,0.445,301.0,0.8048,90.3,84686.0,31350.0,53336.0

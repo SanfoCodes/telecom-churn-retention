@@ -1,0 +1,114 @@
+{
+  "data": {
+    "customers": 7043,
+    "churn_rate": 0.2654,
+    "median_tenure_months": 29.0,
+    "average_monthly_charge": 64.76,
+    "average_monthly_charge_churned": 74.44,
+    "average_monthly_charge_stayed": 61.27,
+    "monthly_revenue_lost_to_churn": 139131.0,
+    "share_of_monthly_revenue_lost": 0.305
+  },
+  "split": {
+    "train": 5634,
+    "test": 1409,
+    "test_churners": 374
+  },
+  "monthly_charge_explained_by_services_r2": 0.9988,
+  "cross_validation": {
+    "logistic_regression": {
+      "roc_auc": 0.8469,
+      "pr_auc": 0.6578,
+      "brier": 0.1345,
+      "mean_predicted": 0.2654,
+      "actual_rate": 0.2654
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.8443,
+      "pr_auc": 0.6541,
+      "brier": 0.1355,
+      "mean_predicted": 0.2652,
+      "actual_rate": 0.2654
+    }
+  },
+  "test": {
+    "logistic_regression": {
+      "roc_auc": 0.8435,
+      "pr_auc": 0.6441,
+      "brier": 0.1374,
+      "mean_predicted": 0.2677,
+      "actual_rate": 0.2654
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.8429,
+      "pr_auc": 0.6369,
+      "brier": 0.1377,
+      "mean_predicted": 0.2676,
+      "actual_rate": 0.2654
+    },
+    "top_decile_churn_rate": 0.7447,
+    "share_of_churners_in_top_2_deciles": 0.5,
+    "share_of_churners_in_top_3_deciles": 0.6497
+  },
+  "campaign": {
+    "assumptions": {
+      "offer_cost": 50.0,
+      "save_rate": 0.3,
+      "value_months": 12
+    },
+    "offer_to_everyone": {
+      "customers_targeted": 1409,
+      "share_targeted": 1.0,
+      "churners_targeted": 374,
+      "share_of_churners_reached": 1.0,
+      "expected_customers_saved": 112.2,
+      "revenue_saved": 97974.0,
+      "offer_cost": 70450.0,
+      "profit": 27524.0
+    },
+    "offer_to_all_month_to_month": {
+      "customers_targeted": 773,
+      "share_targeted": 0.5486,
+      "churners_targeted": 329,
+      "share_of_churners_reached": 0.8797,
+      "expected_customers_saved": 98.7,
+      "revenue_saved": 83946.0,
+      "offer_cost": 38650.0,
+      "profit": 45296.0
+    },
+    "top_20pct_by_risk": {
+      "customers_targeted": 282,
+      "share_targeted": 0.2001,
+      "churners_targeted": 187,
+      "share_of_churners_reached": 0.5,
+      "expected_customers_saved": 56.1,
+      "revenue_saved": 52317.0,
+      "offer_cost": 14100.0,
+      "profit": 38217.0
+    },
+    "model_expected_value_rule": {
+      "customers_targeted": 627,
+      "share_targeted": 0.445,
+      "churners_targeted": 301,
+      "share_of_churners_reached": 0.8048,
+      "expected_customers_saved": 90.3,
+      "revenue_saved": 84686.0,
+      "offer_cost": 31350.0,
+      "profit": 53336.0
+    },
+    "perfect_foresight": {
+      "customers_targeted": 374,
+      "share_targeted": 0.2654,
+      "churners_targeted": 374,
+      "share_of_churners_reached": 1.0,
+      "expected_customers_saved": 112.2,
+      "revenue_saved": 97974.0,
+      "offer_cost": 18700.0,
+      "profit": 79274.0
+    },
+    "best_point_on_curve_in_hindsight": {
+      "share_targeted": 0.46,
+      "profit": 53906.0
+    }
+  }
+}

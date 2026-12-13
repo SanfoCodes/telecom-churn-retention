@@ -1,0 +1,20 @@
+level,churn_rate,customers,factor
+Month-to-month,0.4275,3102,contract
+One year,0.1108,1173,contract
+Two year,0.0287,1359,contract
+0-6 months,0.5222,1170,tenure
+7-12 months,0.3721,567,tenure
+13-24 months,0.2861,818,tenure
+25-48 months,0.2023,1290,tenure
+Over 48 months,0.0995,1789,tenure
+No internet,0.0725,1214,internet
+DSL,0.1869,1937,internet
+Fiber optic,0.4209,2483,internet
+Bank transfer,0.1616,1244,payment_method
+Credit card,0.1492,1213,payment_method
+Electronic check,0.4574,1891,payment_method
+Mailed check,0.1928,1286,payment_method
+Female,0.2663,2801,gender
+Male,0.2644,2833,gender
+0,0.237,4714,senior
+1,0.4109,920,senior
